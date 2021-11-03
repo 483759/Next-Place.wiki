@@ -1,0 +1,34 @@
+### ✈ Next Place
+
+<br/>
+
+* [Home](https://github.com/483759/Next-Place/wiki)
+
+---
+
+### Team AESPA
+
+- [Notion](https://bottlenose-goldfish-b8c.notion.site/5a50c4590a124dcc8f87b3b17d796282)
+
+---
+
+### 프로젝트 기획
+
+- [와이어 프레임](https://www.figma.com/files/project/40497541/Team-project?fuid=977000568864961387)
+- [화면 정의서](https://docs.google.com/presentation/d/1KBRek8AdWimnsP2bnzW3iE_nzpzmPAe-QSpUNju_QwA/edit#slide=id.gf93e480488_0_6)
+
+---
+
+### 프로젝트 설계
+
+- [데이터베이스 설계](https://www.erdcloud.com/d/wHYMXg7ndfC7XsocZ)
+
+---
+
+### 팀 컨벤션
+
+* [Team Culture]()
+* [Branch Strategy]()
+* [Pull Request Convention]()
+* [Commit Convention]()
+* [Backend Convection]()
