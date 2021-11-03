@@ -28,7 +28,7 @@
 ### 팀 컨벤션
 
 * [Team Culture](https://github.com/483759/Next-Place/wiki/team-culture)
-* [Branch Strategy]()
+* [Branch Strategy](https://github.com/483759/Next-Place/wiki/branch-strategy)
 * [Pull Request Convention]()
 * [Commit Convention]()
 * [Backend Convection]()
