@@ -31,5 +31,10 @@
 * [Branch Strategy](https://github.com/483759/Next-Place/wiki/branch-strategy)
 * [Pull Request Convention](https://github.com/483759/Next-Place/wiki/Pull-Request-Convention)
 * [Commit Convention](https://github.com/483759/Next-Place/wiki/Commit-Convention)
-* [Backend Convection](https://github.com/483759/Next-Place/wiki/Back-End-Convention)
 * [Jira Convection](https://github.com/483759/Next-Place/wiki/Jira-Convention)
+
+---
+
+### Back-End 
+
+* [Code Convention](https://github.com/483759/Next-Place/wiki/Code-Convention)
