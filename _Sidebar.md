@@ -29,6 +29,7 @@
 
 * [Team Culture](https://github.com/483759/Next-Place/wiki/team-culture)
 * [Branch Strategy](https://github.com/483759/Next-Place/wiki/branch-strategy)
-* [Pull Request Convention]()
-* [Commit Convention]()
-* [Backend Convection]()
+* [Pull Request Convention](https://github.com/483759/Next-Place/wiki/Pull-Request-Convention)
+* [Commit Convention](https://github.com/483759/Next-Place/wiki/Commit-Convention)
+* [Backend Convection](https://github.com/483759/Next-Place/wiki/Back-End-Convention)
+* [Jira Convection](https://github.com/483759/Next-Place/wiki/Jira-Convention)
