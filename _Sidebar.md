@@ -3,6 +3,9 @@
 <br/>
 
 * [Home](https://github.com/483759/Next-Place/wiki)
+* [기술 스택](https://github.com/483759/Next-Place/wiki/Tech-Stack)
+* [서버 아키텍처](https://github.com/483759/Next-Place/wiki/Server-Architecture-Structure)
+* [배포 아키텍처](https://github.com/483759/Next-Place/wiki/Project-Deploy-Structure)
 
 ---
 
