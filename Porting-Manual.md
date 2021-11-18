@@ -18,7 +18,8 @@
 - Firebase Google Auth
 
 ### Spring 설정
-- application.yml 
+- application.yml
+- firebase-key.json이 추가로 필요
 ```
 server: 
         servlet:
@@ -70,15 +71,3 @@ springdoc:
   paths-to-match:
     - /**
 ```
-
-### AWS
-- Docker 구조
-```
-┬─ docker-compose.yml : docker-compose 설정 파일, `spring`, `redis`, `nginx`관련 볼륨 설정이 들어가 있음
-├─ firebase : firebase 키 값 저장 장소
-├─ mysql : mysql의 데이터를 저장할 볼륨 장소
-├─ nginx ─ nginx.conf: nginx 관련 설정이 들어감. Request와 Response를 중개하는 Proxy 서버
-├─ proxy ─ proxy.conf: nginx의 proxy 관련 설정이 들어간 폴더, 
-└─ redis : redis의 데이터를 저장할 볼륨 장소
-```
-
